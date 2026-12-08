@@ -5,7 +5,7 @@ import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.client.gui.widget.ButtonWidget;
 import net.minecraft.client.gui.widget.TextFieldWidget;
-import net.minecraft.client.input.Click;
+import net.minecraft.client.gui.Click;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.Items;
 import net.minecraft.text.Text;
@@ -183,7 +183,7 @@ public class VortexScreen extends Screen {
             if (active) ctx.fill(px + 12, ty, px + SIDE_W - 12, ty + 30, Ui.CARD_BG);
             else if (hover) ctx.fill(px + 12, ty, px + SIDE_W - 12, ty + 30, 0x14FFFFFF);
             if (active) ctx.fill(px + 12, ty, px + 14, ty + 30, Ui.ACCENT);
-            ctx.drawBorder(px + 26, ty + 9, 12, 12, active ? Ui.ACCENT : Ui.MUTED);
+            ctx.drawStrokedRectangle(px + 26, ty + 9, 12, 12, active ? Ui.ACCENT : Ui.MUTED);
             ctx.drawText(this.textRenderer, t2.label, px + 48, ty + 11, active ? Ui.TEXT : Ui.MUTED, false);
             ty += 36;
         }
@@ -233,7 +233,7 @@ public class VortexScreen extends Screen {
             boolean hover = Ui.inside(mouseX, mouseY, x, y, cardW, CARD_H);
             boolean on = e.on().getAsBoolean();
             ctx.fill(x, y, x + cardW, y + CARD_H, hover ? Ui.CARD_HOVER : Ui.CARD_BG);
-            ctx.drawBorder(x, y, cardW, CARD_H, on ? Ui.ACCENT : Ui.BORDER);
+            ctx.drawStrokedRectangle(x, y, cardW, CARD_H, on ? Ui.ACCENT : Ui.BORDER);
             ctx.fill(x + 10, y + 10, x + 30, y + 30, e.color());
             ctx.drawText(this.textRenderer, e.name().substring(0, 1), x + 16, y + 15, Ui.TEXT, false);
             if (e.real()) {
