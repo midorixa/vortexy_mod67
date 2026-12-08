@@ -1,0 +1,35 @@
+{
+  "key.vortex_mod.open_menu": "VORTEX MOD-Menü öffnen",
+  "key.category.vortex_mod.main": "VORTEX MOD",
+
+  "vortex_mod.screen.title": "VORTEX MOD",
+  "vortex_mod.screen.global_size": "Item-Größe",
+  "vortex_mod.screen.item_sizes": "Einzelne Item-Größen (%s)...",
+  "vortex_mod.screen.item_sizes.tooltip": "Gib einzelnen Items eine eigene Größe, z. B. Bruchstein kleiner machen, damit der Boden übersichtlich bleibt.",
+  "vortex_mod.screen.done": "Fertig",
+
+  "vortex_mod.option.enable": "VORTEX MOD",
+  "vortex_mod.option.enable.tooltip": "Hauptschalter. Aus = Vanilla-Darstellung und Vanilla-Größe.",
+  "vortex_mod.option.castShadows": "Schatten",
+  "vortex_mod.option.castShadows.tooltip": "Schatten für Item-Entities rendern.",
+  "vortex_mod.option.renderSidesOfItems": "Seitenflächen",
+  "vortex_mod.option.renderSidesOfItems.tooltip": "Seiten von Item-Entities mit 2D-Modell rendern.",
+  "vortex_mod.option.affect3DModels": "3D-Modelle",
+  "vortex_mod.option.affect3DModels.tooltip": "Auch 3D-Modelle (z. B. Blöcke) als zur Kamera zeigende Billboards darstellen.",
+
+  "vortex_mod.sizes.title": "Einzelne Item-Größen",
+  "vortex_mod.sizes.info": "Diese Größen überschreiben die globale Item-Größe.",
+  "vortex_mod.sizes.empty": "Noch keine Einträge. Füge Items hinzu, die den Boden zumüllen.",
+  "vortex_mod.sizes.add": "+ Item hinzufügen",
+  "vortex_mod.sizes.held": "Item in der Hand",
+  "vortex_mod.sizes.held.tooltip": "Das Item in deiner Haupthand hinzufügen.",
+  "vortex_mod.sizes.back": "Zurück",
+  "vortex_mod.sizes.remove": "Entfernen (zurück zur globalen Größe)",
+
+  "vortex_mod.add.title": "Item hinzufügen",
+  "vortex_mod.add.search": "Nach Name oder ID suchen...",
+  "vortex_mod.add.none": "Keine Items gefunden.",
+  "vortex_mod.add.cancel": "Abbrechen",
+
+  "vortex_mod.page": "Seite %s / %s"
+}

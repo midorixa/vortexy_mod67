@@ -1,0 +1,35 @@
+{
+  "key.vortex_mod.open_menu": "Open VORTEX MOD menu",
+  "key.category.vortex_mod.main": "VORTEX MOD",
+
+  "vortex_mod.screen.title": "VORTEX MOD",
+  "vortex_mod.screen.global_size": "Item size",
+  "vortex_mod.screen.item_sizes": "Individual item sizes (%s)...",
+  "vortex_mod.screen.item_sizes.tooltip": "Give single items their own size, e.g. make cobblestone smaller so it stops cluttering the floor.",
+  "vortex_mod.screen.done": "Done",
+
+  "vortex_mod.option.enable": "VORTEX MOD",
+  "vortex_mod.option.enable.tooltip": "Master switch. Off = vanilla item rendering and vanilla item size.",
+  "vortex_mod.option.castShadows": "Shadows",
+  "vortex_mod.option.castShadows.tooltip": "Render entity shadows for item entities.",
+  "vortex_mod.option.renderSidesOfItems": "Side faces",
+  "vortex_mod.option.renderSidesOfItems.tooltip": "Render the sides of item entities which are 2D models.",
+  "vortex_mod.option.affect3DModels": "3D models",
+  "vortex_mod.option.affect3DModels.tooltip": "Also turn 3D models (such as blocks) into camera-facing billboards.",
+
+  "vortex_mod.sizes.title": "Individual item sizes",
+  "vortex_mod.sizes.info": "These sizes override the global item size.",
+  "vortex_mod.sizes.empty": "No individual sizes yet. Add the items that clutter the floor.",
+  "vortex_mod.sizes.add": "+ Add item",
+  "vortex_mod.sizes.held": "Held item",
+  "vortex_mod.sizes.held.tooltip": "Add the item in your main hand.",
+  "vortex_mod.sizes.back": "Back",
+  "vortex_mod.sizes.remove": "Remove (back to the global size)",
+
+  "vortex_mod.add.title": "Add item",
+  "vortex_mod.add.search": "Search by name or id...",
+  "vortex_mod.add.none": "No items found.",
+  "vortex_mod.add.cancel": "Cancel",
+
+  "vortex_mod.page": "Page %s / %s"
+}
